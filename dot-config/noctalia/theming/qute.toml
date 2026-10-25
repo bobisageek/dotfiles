@@ -1,0 +1,4 @@
+[theme.templates.user.my-qutebrowser]
+input_path = "$XDG_CONFIG_HOME/noctalia/theming/qute-colors.py"
+output_path = "$XDG_CONFIG_HOME/qutebrowser/noctalia/colors.py"
+post_hook = "pkill -SIGHUP qutebrowser >/dev/null 2>&1 || true"
