@@ -21,4 +21,8 @@ hs.hotkey.bind({"ctrl"}, "`", function()
   exec.nu("switch_app_window")
 end)
 
+hs.hotkey.bind({"ctrl"}, "Space", function()
+  exec.nu("switch_window")
+end)
+
 hs.hotkey.bind(keys.hyper, "h", rb.recursiveBind(hs_menu.menuMap))
