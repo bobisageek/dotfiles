@@ -5,6 +5,7 @@
     { source: "dot-config/kanata", destination: "~/.config", type: "symlink" },
     { source: "dot-config/kitty", destination: "~/.config", type: "symlink" },
     { source: "dot-config/zellij", destination: "~/.config", type: "symlink" },
+    { source: "dot-config/pi/extensions", destination: "~/.config/pi/agent", type: "symlink" },
     { source: "dot-agents/skills", destination: "~/.agents", type: "symlink" },
     { source: "dot-local/bin/kt", destination: "~/.local/bin", type: "symlink" },
     { source: "dot-local/bin/fzf_common_dirs", destination: "~/.local/bin", type: "symlink" },
